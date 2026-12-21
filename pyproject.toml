@@ -8,7 +8,7 @@ dev = [
   "pytest-homeassistant-custom-component==0.13.375",
   "pyimatrix",
   "syrupy",
-  "ruff>=0.8",
+  "ruff>=0.17.8",
   "mypy>=1.13",
 ]
 
